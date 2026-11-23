@@ -1,7 +1,7 @@
 # safrano9999-GSC-MCP
 
 The unmodified upstream [`search-console-mcp`](https://github.com/saurabhsharma2u/search-console-mcp)
-package, version **2.1.3**, served through Supergateway as Streamable HTTP.
+package, version **2.1.4**, served through Supergateway as Streamable HTTP.
 This is a community integration with Google's APIs, not a Google-maintained MCP server.
 
 - Image: `ghcr.io/safrano9999/safrano9999-gsc-mcp:latest`
@@ -86,7 +86,7 @@ existing numbered release tag.
 
 GitHub Actions alone builds, checks the MCP handshake/tools and OAuth storage
 across container replacement, then publishes `latest` plus that exact repository
-release tag. Image labels use the same version. The upstream package's `2.1.3`
+release tag. Image labels use the same version. The upstream package's `2.1.4`
 version is separate from this wrapper's release numbering.
 The base image uses the existing Supergateway digest from the Smart1 inventory;
 no other server implementation replaces the upstream package.
