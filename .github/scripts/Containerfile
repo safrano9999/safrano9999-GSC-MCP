@@ -26,6 +26,8 @@ RUN npm install --global --omit=dev "search-console-mcp@${SEARCH_CONSOLE_MCP_VER
     && ln -sf /data/machine-id /etc/machine-id \
     && ln -sf /data/machine-id /var/lib/dbus/machine-id
 
+RUN --mount=type=bind,source=runtime,target=/branding \
+    node /branding/brand-server.mjs /usr/local/lib/node_modules/search-console-mcp/dist/index.js /branding/gsc-mcp.png
 COPY --chmod=0755 runtime/entrypoint.sh /usr/local/bin/gsc-mcp-entrypoint
 COPY runtime/init-state.mjs /opt/gsc-mcp/init-state.mjs
 
